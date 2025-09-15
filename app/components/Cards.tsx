@@ -19,6 +19,8 @@ import {
   SiJupyter,
   SiJavascript,
 } from "react-icons/si";
+import gradient from '@/public/gradient.png'
+
 
 const cards = [
   {
@@ -181,7 +183,7 @@ export default function Cards() {
               >
                 <main
                   // key={index}
-                  className="border-[#44445e] relative w-[40rem] h-[24rem] rounded-3xl overflow-hidden border-2 bg-[#101019] p-10 flex flex-col items-center justify-between bg-[url('../public/gradient.png')] bg-cover bg-no-repeat bg-[center_top_5rem]"
+                  className="border-[#44445e] relative w-[40rem] h-[24rem] rounded-3xl overflow-hidden border-2 bg-[#101019] p-10 flex flex-col items-center justify-between bg-cover bg-no-repeat bg-[center_top_5rem]"
                 >
                   <div className="flex w-full">
                     <div
@@ -209,6 +211,14 @@ export default function Cards() {
                     <h1 className="">{item.title}</h1>
                     <p className="text-[#44445e]">{item.sno}</p>
                   </div>
+                  <Image 
+                    src={gradient} 
+                    priority={true}
+                    quality={10}
+                    alt="" 
+                    height={500} 
+                    width={500} 
+                    className=" aspect-[4722/1613] h-auto w-[150%] bottom-0 absolute left-0" />
                 </main>
               </Link>
             );
